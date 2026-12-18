@@ -25,7 +25,7 @@
 
 ###
 
-<h2 align="left">Tech Stack :</h2>
+<!-- <h2 align="left">Tech Stack :</h2>
 
 ###
 
@@ -75,5 +75,5 @@
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=drunktrader&theme=dark" height="170" alt="profile summary graph"  />
 </div>
-
+ -->
 ###
