@@ -3,77 +3,119 @@
   <img src="https://github.com/user-attachments/assets/f33bdc4b-52f6-48c6-a909-311eafd9fea6" alt="Deku" width="300" />
 </div>
 
-<!-- <div align="center">
-  <img src="ascii-art.png" alt="GitHub Banner" width="15%" />
-</div> -->
+### hey, I'm Neeraj 👋
 
-<h2 align="left">Connect with me on :</h2>
+I'm an Automation & Robotics graduate who likes building software close to the metal - C++, Rust, backend systems, developer tools, embedded devices, and the occasional questionable experiment.
 
-###
+I spend a lot of time debugging unfamiliar codebases, contributing upstream, and building things to find out whether they can actually work.
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/drunktrader/" target="_blank" rel="noopener noreferrer">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://x.com/whyyneeeraj" target="_blank" rel="noopener noreferrer">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
-  </a>
-  <a href="https://www.instagram.com/whyyneeeraj/" target="_blank" rel="noopener noreferrer">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-  </a>
-</div>
+**Currently interested in:** systems / backend engineering, low-latency infrastructure, embedded C/C++, and AI tooling.
 
-###
+#### :shipit: things I've built
 
-<!-- <h2 align="left">Tech Stack :</h2>
+* [PolyCrab](https://github.com/DrunkTrader/polycrab) - Rust-based Polymarket copy-trading toolkit with a terminal UI and simulated execution.
+* [fast-ignore-rs](https://github.com/DrunkTrader/fast-ignore-rs) - high-throughput Rust file/path ignore matching; benchmarks and multi-platform tooling.
+* [FixEngine](https://github.com/DrunkTrader/FixEngine) - a modern C++ FIX protocol parser and ingestion engine.
+* [Pudding](https://github.com/DrunkTrader/pudding) - an open-source voice dictation / speech-to-text project.
+* [Oxide](https://github.com/DrunkTrader/oxide) - a native desktop workspace for notes and searchable screenshots.
+* [Courage](https://github.com/DrunkTrader/courage) - a desktop replay recorder with voice activation and hotkeys.
+* [Rigged Audio](https://github.com/DrunkTrader/rigged_audio) - a desktop audio stem-separation application.
+* [Discord Vault](https://github.com/DrunkTrader/discord-vault) - encrypted file storage and sharing using AES-256-GCM and X25519.
+* [LazyClipper](https://github.com/DrunkTrader/lazy_clipper) - AI-assisted video clipping with transcription and captions.
+* [Augur](https://github.com/ShogunLabs/augur) - an IPO data ingestion and tracking backend.
+* [SilentShorts](https://github.com/DrunkTrader/silentshorts) - video clipping and publishing automation with Telegram and Google integrations.
 
-###
+#### 🤝 open source projects I've contributed to
 
-<div align="left">
+**18 directly merged upstream PRs and 5 contributions merged through maintainer PRs, across 11 repositories.**
 
+* [OpenAI - openai-live-esp32](https://github.com/openai/openai-live-esp32) - ESP32 session reliability, transcript privacy, event handling and CI improvements. (**5 contributions merged via maintainer PRs, with original authorship preserved**)
+* [Qualcomm — dmfx](https://github.com/qualcomm/dmfx/pulls?q=is%3Apr+is%3Amerged+author%3ADrunkTrader) - ELF and binary map tooling, crash fixes and display correctness. (**3 merged**)
+* [Zerodha — kite-cli](https://github.com/zerodha/kite-cli/pulls?q=is%3Apr+is%3Amerged+author%3ADrunkTrader) - Trading TUI order execution and feedback. (**3 merged**)
+* [ROS 2 Control](https://github.com/ros-controls/ros2_control/pulls?q=is%3Apr+is%3Amerged+author%3ADrunkTrader) - Controller namespace handling. (**1 merged**)
+* [Blobasaur](https://github.com/iamd3vil/blobasaur/pulls?q=is%3Apr+is%3Amerged+author%3ADrunkTrader) - Database recovery and cluster networking. (**1 merged**)
+* [FailproofAI](https://github.com/FailproofAI/failproofai/pulls?q=is%3Apr+is%3Amerged+author%3ADrunkTrader) - Agent hook compatibility tests. (**1 merged**)
+* [Garudex Labs — caracal](https://github.com/Garudex-Labs/caracal/pulls?q=is%3Apr+is%3Amerged+author%3ADrunkTrader) - Service test coverage and toolchain checks. (**1 merged**)
+* [OpenLoco](https://github.com/OpenLoco/OpenLoco/pulls?q=is%3Apr+is%3Amerged+author%3ADrunkTrader) - Graphics correctness. (**1 merged**)
+* [Lobster](https://github.com/aardappel/lobster/pulls?q=is%3Apr+is%3Amerged+author%3ADrunkTrader) - Code cleanup and CLI documentation. (**2 merged**)
+* [pkg.bot](https://github.com/knadh/pkg.bot/pulls?q=is%3Apr+is%3Amerged+author%3ADrunkTrader) - Health endpoints, tests and documentation. (**4 merged**)
+* [TON Society — grants-and-bounties](https://github.com/ton-society/grants-and-bounties/pulls?q=is%3Apr+is%3Amerged+author%3ADrunkTrader) - Documentation and link corrections. (**1 merged**)
 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) 
-![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) 
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) 
-![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) 
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<details>
+<summary><b>merged pull requests (click to expand)</b></summary>
 
+#### OpenAI - openai-live-esp32
 
-</div>
+Five original contributions were carried forward into maintainer-authored PRs and merged upstream on December 31, 2026, with original authorship preserved:
 
-###
+* [#41](https://github.com/openai/openai-live-esp32/pull/41) → [#74](https://github.com/openai/openai-live-esp32/pull/74) - Preserved microphone mute during session startup.
+* [#44](https://github.com/openai/openai-live-esp32/pull/44) → [#75](https://github.com/openai/openai-live-esp32/pull/75) - Made transcript logging opt-in by default.
+* [#42](https://github.com/openai/openai-live-esp32/pull/42) → [#76](https://github.com/openai/openai-live-esp32/pull/76) - Fixed the incoming Live event size limit mismatch.
+* [#43](https://github.com/openai/openai-live-esp32/pull/43) → [#80](https://github.com/openai/openai-live-esp32/pull/80) - Stopped repeated TLS warmups on idle devices.
+* [#49](https://github.com/openai/openai-live-esp32/pull/49) → [#81](https://github.com/openai/openai-live-esp32/pull/81) - Ensured host test suites run once on every pull request.
 
-<h2 align="left">Contributions :</h2>
+#### Qualcomm — dmfx
 
-###
+* [qualcomm/dmfx#6](https://github.com/qualcomm/dmfx/pull/6) - Fix Build Size Diff and padding table cell text (**merged**).
+* [qualcomm/dmfx#7](https://github.com/qualcomm/dmfx/pull/7) - Fix crash opening Output Sections without output sections (**merged**).
+* [qualcomm/dmfx#8](https://github.com/qualcomm/dmfx/pull/8) - Allow long symbol names in the binary map string table (**merged**).
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drunktrader/drunktrader/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/drunktrader/drunktrader/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/drunktrader/drunktrader/output/github-snake.svg" />
-</picture>
+#### Zerodha — kite-cli
 
-###
+* [zerodha/kite-cli#156](https://github.com/zerodha/kite-cli/pull/156) - fix(tui): say when a regular order is sent as AMO (**merged**).
+* [zerodha/kite-cli#157](https://github.com/zerodha/kite-cli/pull/157) - fix(tui): keep a failed order's message on screen (**merged**).
+* [zerodha/kite-cli#165](https://github.com/zerodha/kite-cli/pull/165) - fix(tui): finish confirmed changes before the TUI exits (**merged**).
 
-<h2 align="left">Statistics :</h2>
+#### ROS 2 Control
 
-###
+* [ros-controls/ros2_control#3863](https://github.com/ros-controls/ros2_control/pull/3863) - fix(controller_manager): fix namespace handling in check_controllers_running (**merged**).
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=drunktrader&theme=dark" height="170" alt="profile summary graph"  />
-</div>
- -->
-###
+#### Blobasaur
+
+* [iamd3vil/blobasaur#32](https://github.com/iamd3vil/blobasaur/pull/32) - fix: recreate namespace tables after a failed commit, advertise gossip on the cluster port (**merged**).
+
+#### FailproofAI
+
+* [FailproofAI/failproofai#1218](https://github.com/FailproofAI/failproofai/pull/1218) - test(hooks): check the hook path's agent list against the supported agents (**merged**).
+
+#### Garudex Labs — caracal
+
+* [Garudex-Labs/caracal#467](https://github.com/Garudex-Labs/caracal/pull/467) - test: harden service coverage and toolchain checks (**merged**).
+
+#### OpenLoco
+
+* [OpenLoco/OpenLoco#4132](https://github.com/OpenLoco/OpenLoco/pull/4132) - fix(graphics): correct bridgeShadowQuarter3Slope10-18 image IDs (**merged**).
+
+#### Lobster
+
+* [aardappel/lobster#457](https://github.com/aardappel/lobster/pull/457) - fix: removed duplicate imports (**merged**).
+* [aardappel/lobster#458](https://github.com/aardappel/lobster/pull/458) - docs: fix --errors option name in command line usage (**merged**).
+
+#### pkg.bot
+
+* [knadh/pkg.bot#2](https://github.com/knadh/pkg.bot/pull/2) - Fix download URL for Repology database dump (**merged**).
+* [knadh/pkg.bot#5](https://github.com/knadh/pkg.bot/pull/5) - added file .gitignore (**merged**).
+* [knadh/pkg.bot#7](https://github.com/knadh/pkg.bot/pull/7) - Fix: failing search repo dropdown test (**merged**).
+* [knadh/pkg.bot#9](https://github.com/knadh/pkg.bot/pull/9) - fix: address health endpoint feedback (**merged**).
+
+#### TON Society — grants-and-bounties
+
+* [ton-society/grants-and-bounties#1075](https://github.com/ton-society/grants-and-bounties/pull/1075) - docs: fix typos and link consistency in GRANT_PROGRAM_GUIDELINES.md (**merged**).
+
+</details>
+
+#### 🧰 technologies I work with
+
+**Languages:** C, C++17/20, Python, TypeScript/JavaScript, SQL  
+**Systems:** Linux, Docker, GitHub Actions, Redis, PostgreSQL  
+**Backend / AI:** FastAPI, Flask, LLM integrations  
+**Embedded:** ESP32-S3, ESP-IDF, FreeRTOS
+
+#### 📬 find me elsewhere
+
+* **Portfolio:** https://drunktrader.dev
+* **LinkedIn:** https://www.linkedin.com/in/drunktrader/
+* **X:** https://x.com/whyyneeeraj
+* **Email:** reachoutneerajkumar@gmail.com
+
+_Always building something. Usually debugging something else._
