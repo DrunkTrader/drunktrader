@@ -3,13 +3,13 @@ Hey, I'm Neeraj. I like building things with C++, Rust and Python, breaking them
 **Wanna know where my code ended up?**
 
 - **[OpenAI](https://github.com/openai/openai-live-esp32)** - 5 contributions merged through maintainers' PRs: [#74](https://github.com/openai/openai-live-esp32/pull/74), [#75](https://github.com/openai/openai-live-esp32/pull/75), [#76](https://github.com/openai/openai-live-esp32/pull/76), [#80](https://github.com/openai/openai-live-esp32/pull/80), [#81](https://github.com/openai/openai-live-esp32/pull/81).
-- **[Qualcomm](https://github.com/qualcomm/dmfx/pulls?q=is%3Apr+is%3Amerged+author%3ADrunkTrader)** - 3 merged PRs in ELF and map-file tooling.
-- **[Zerodha](https://github.com/zerodha/kite-cli/pulls?q=is%3Apr+is%3Amerged+author%3ADrunkTrader)** - 3 merged PRs in trading infrastructure and TUI reliability.
+- **[Qualcomm](https://github.com/qualcomm/dmfx/pulls?q=is%3Apr+is%3Amerged+author%3ADrunkTrader)** - 3 merged PRs in ELF and map-file tooling: [#6](https://github.com/qualcomm/dmfx/pull/6), [#7](https://github.com/qualcomm/dmfx/pull/7), [#8](https://github.com/qualcomm/dmfx/pull/8).
+- **[Zerodha](https://github.com/zerodha/kite-cli/pulls?q=is%3Apr+is%3Amerged+author%3ADrunkTrader)** - 3 merged PRs: [#156](https://github.com/zerodha/kite-cli/pull/156), [#157](https://github.com/zerodha/kite-cli/pull/157), [#165](https://github.com/zerodha/kite-cli/pull/165), and 2 bug reports that led to merged fixes: [#169](https://github.com/zerodha/kite-cli/issues/169), [#170](https://github.com/zerodha/kite-cli/issues/170).
 
 Also contributed to [ROS 2 Control](https://github.com/ros-controls/ros2_control/pull/3863), [Blobasaur](https://github.com/iamd3vil/blobasaur/pull/32), [pkg.bot](https://github.com/knadh/pkg.bot/pulls?q=is%3Apr+is%3Amerged+author%3ADrunkTrader), [FailproofAI](https://github.com/FailproofAI/failproofai/pull/1218), [Garudex Labs](https://github.com/Garudex-Labs/caracal/pull/467), [OpenLoco](https://github.com/OpenLoco/OpenLoco/pull/4132), [Lobster](https://github.com/aardappel/lobster/pulls?q=is%3Apr+is%3Amerged+author%3ADrunkTrader) and [TON Society](https://github.com/ton-society/grants-and-bounties/pull/1075).
 
 <details>
-<summary><b>All my open-source contributions (23 accepted contributions across 11 repositories)</b></summary>
+<summary><b>All my open-source contributions (25 accepted contributions across 11 repositories)</b></summary>
 
 #### OpenAI - openai-live-esp32
 
@@ -33,6 +33,11 @@ Five contributions merged through maintainer PRs, with original authorship prese
 - [#157](https://github.com/zerodha/kite-cli/pull/157): Preserved failed-order feedback in the TUI.
 - [#165](https://github.com/zerodha/kite-cli/pull/165): Ensured confirmed trading actions finish before the TUI exits.
 
+**Bug reports that led to merged fixes:**
+
+- [Issue #169](https://github.com/zerodha/kite-cli/issues/169) → [Merged PR #172](https://github.com/zerodha/kite-cli/pull/172): Reported stale last-traded prices in the GTT pane; the fix displays live prices instead.
+- [Issue #170](https://github.com/zerodha/kite-cli/issues/170) → [Merged PR #171](https://github.com/zerodha/kite-cli/pull/171): Reported missing retries after instrument-list download failures; the fix adds automatic retries with backoff.
+
 #### Robotics and simulation
 
 - [ROS 2 Control #3863](https://github.com/ros-controls/ros2_control/pull/3863): Fixed namespace handling when checking running controllers.
@@ -54,7 +59,7 @@ Five contributions merged through maintainer PRs, with original authorship prese
 - [Lobster #458](https://github.com/aardappel/lobster/pull/458): Corrected CLI option documentation.
 - [TON Society #1075](https://github.com/ton-society/grants-and-bounties/pull/1075): Fixed documentation and link consistency.
 
-All pull requests listed above were merged directly or incorporated through a merged maintainer PR.
+All submitted PRs listed above were merged directly or incorporated through a merged maintainer PR. Both listed bug reports led to merged fixes.
 
 </details>
 
