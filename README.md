@@ -8,6 +8,56 @@ Hey, I'm Neeraj. I like building things with C++, Rust and Python, breaking them
 
 Also contributed to [ROS 2 Control](https://github.com/ros-controls/ros2_control/pull/3863), [Blobasaur](https://github.com/iamd3vil/blobasaur/pull/32), [pkg.bot](https://github.com/knadh/pkg.bot/pulls?q=is%3Apr+is%3Amerged+author%3ADrunkTrader), [FailproofAI](https://github.com/FailproofAI/failproofai/pull/1218), [Garudex Labs](https://github.com/Garudex-Labs/caracal/pull/467), [OpenLoco](https://github.com/OpenLoco/OpenLoco/pull/4132), [Lobster](https://github.com/aardappel/lobster/pulls?q=is%3Apr+is%3Amerged+author%3ADrunkTrader) and [TON Society](https://github.com/ton-society/grants-and-bounties/pull/1075).
 
+<details>
+<summary><b>All my open-source contributions (23 accepted contributions across 11 repositories)</b></summary>
+
+#### OpenAI - openai-live-esp32
+
+Five contributions merged through maintainer PRs, with original authorship preserved:
+
+- [#41](https://github.com/openai/openai-live-esp32/pull/41) → [#74](https://github.com/openai/openai-live-esp32/pull/74): Preserved microphone mute during session startup.
+- [#44](https://github.com/openai/openai-live-esp32/pull/44) → [#75](https://github.com/openai/openai-live-esp32/pull/75): Made transcript logging opt-in for privacy.
+- [#42](https://github.com/openai/openai-live-esp32/pull/42) → [#76](https://github.com/openai/openai-live-esp32/pull/76): Fixed the incoming Live event size limit mismatch.
+- [#43](https://github.com/openai/openai-live-esp32/pull/43) → [#80](https://github.com/openai/openai-live-esp32/pull/80): Stopped repeated TLS warmups on idle devices.
+- [#49](https://github.com/openai/openai-live-esp32/pull/49) → [#81](https://github.com/openai/openai-live-esp32/pull/81): Ensured host test suites run once on every PR.
+
+#### Qualcomm - dmfx
+
+- [#6](https://github.com/qualcomm/dmfx/pull/6): Fixed Build Size Diff and padding table formatting.
+- [#7](https://github.com/qualcomm/dmfx/pull/7): Fixed a crash when opening output sections without data.
+- [#8](https://github.com/qualcomm/dmfx/pull/8): Fixed handling of long symbol names in binary map string tables.
+
+#### Zerodha - kite-cli
+
+- [#156](https://github.com/zerodha/kite-cli/pull/156): Clarified when a regular order is sent as an after-market order.
+- [#157](https://github.com/zerodha/kite-cli/pull/157): Preserved failed-order feedback in the TUI.
+- [#165](https://github.com/zerodha/kite-cli/pull/165): Ensured confirmed trading actions finish before the TUI exits.
+
+#### Robotics and simulation
+
+- [ROS 2 Control #3863](https://github.com/ros-controls/ros2_control/pull/3863): Fixed namespace handling when checking running controllers.
+- [OpenLoco #4132](https://github.com/OpenLoco/OpenLoco/pull/4132): Corrected bridge-shadow graphics IDs.
+
+#### Infrastructure and developer tooling
+
+- [Blobasaur #32](https://github.com/iamd3vil/blobasaur/pull/32): Fixed namespace recovery after failed commits and gossip port advertisement.
+- [FailproofAI #1218](https://github.com/FailproofAI/failproofai/pull/1218): Added tests for consistency across supported agent lists.
+- [Garudex Labs/caracal #467](https://github.com/Garudex-Labs/caracal/pull/467): Improved service test coverage and toolchain checks.
+- [pkg.bot #2](https://github.com/knadh/pkg.bot/pull/2): Fixed the Repology database download URL.
+- [pkg.bot #5](https://github.com/knadh/pkg.bot/pull/5): Added ignore rules for generated and local files.
+- [pkg.bot #7](https://github.com/knadh/pkg.bot/pull/7): Fixed failing repository search dropdown tests.
+- [pkg.bot #9](https://github.com/knadh/pkg.bot/pull/9): Addressed health endpoint feedback.
+
+#### Languages and blockchain
+
+- [Lobster #457](https://github.com/aardappel/lobster/pull/457): Removed duplicate imports.
+- [Lobster #458](https://github.com/aardappel/lobster/pull/458): Corrected CLI option documentation.
+- [TON Society #1075](https://github.com/ton-society/grants-and-bounties/pull/1075): Fixed documentation and link consistency.
+
+All pull requests listed above were merged directly or incorporated through a merged maintainer PR.
+
+</details>
+
 **Some things I've built**
 
 - [FixEngine](https://github.com/DrunkTrader/FixEngine) - Modern C++ FIX protocol parser.
